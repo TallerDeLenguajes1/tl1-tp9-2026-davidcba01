@@ -1,5 +1,9 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿// Namespaces para versiones antiguas de NET
+using System;
+using System.IO;
+
+// See https://aka.ms/new-console-template for more information
+// Console.WriteLine("Hello, World!");
 
 // ○ Al iniciar, la aplicación deberá solicitar al usuario que ingrese el path de un 
 // directorio que desea analizar.
@@ -10,12 +14,12 @@ string ruta;
 
 do
 {
-    Console.Write("Ingrese la ruta del directorio que desea analizar: ");
+    Console.Write("\nIngrese la ruta del directorio que desea analizar: ");
     ruta = Console.ReadLine();
 
     if (!Directory.Exists(ruta))
     {
-        Console.WriteLine("El directorio no existe. Intente nuevamente.\n");
+        Console.WriteLine("El directorio no existe. Intente nuevamente.");
     }
 
 } while (!Directory.Exists(ruta));
@@ -84,4 +88,4 @@ using (StreamWriter escritor = new StreamWriter(rutaCSV))
 }
 
 Console.WriteLine("\nReporte CSV generado correctamente.");
-Console.WriteLine($"Se creó el archivo: {rutaCSV}");
+Console.WriteLine($"Se creó el archivo: {rutaCSV}\n");
